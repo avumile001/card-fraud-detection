@@ -1,0 +1,11 @@
+﻿txn_id,was_really_fraud,note,written_by
+119743,1,"Flagged for review: amount R42 (0.0x the customer's usual spend), hour 5, channel online, country NG, category electronics, 3 other transactions in the last 10 minutes, model fraud score 1.00.",template
+119739,1,"Flagged for review: amount R9,526 (6.8x the customer's usual spend), hour 5, channel online, country GB, category electronics, 0 other transactions in the last 10 minutes, model fraud score 0.99.",template
+118759,1,"Flagged for review: amount R5,740 (4.9x the customer's usual spend), hour 5, channel online, country US, category travel, 0 other transactions in the last 10 minutes, model fraud score 0.99.",template
+115741,1,"Flagged for review: amount R3,938 (3.6x the customer's usual spend), hour 4, channel online, country NG, category electronics, 0 other transactions in the last 10 minutes, model fraud score 0.99.",template
+114100,1,"Flagged for review: amount R19 (0.0x the customer's usual spend), hour 5, channel online, country ZA, category travel, 3 other transactions in the last 10 minutes, model fraud score 0.99.",template
+114507,1,"Flagged for review: amount R4,661 (5.7x the customer's usual spend), hour 4, channel online, country AE, category electronics, 3 other transactions in the last 10 minutes, model fraud score 0.99.",template
+116783,1,"Flagged for review: amount R36 (0.0x the customer's usual spend), hour 10, channel online, country US, category online_services, 2 other transactions in the last 10 minutes, model fraud score 0.98.",template
+118934,1,"Flagged for review: amount R9,789 (6.6x the customer's usual spend), hour 17, channel online, country NG, category travel, 3 other transactions in the last 10 minutes, model fraud score 0.98.",template
+117972,1,"Flagged for review: amount R3,749 (3.9x the customer's usual spend), hour 4, channel online, country AE, category online_services, 0 other transactions in the last 10 minutes, model fraud score 0.98.",template
+113973,1,"Flagged for review: amount R5,589 (6.1x the customer's usual spend), hour 18, channel online, country NG, category online_services, 2 other transactions in the last 10 minutes, model fraud score 0.97.",template
